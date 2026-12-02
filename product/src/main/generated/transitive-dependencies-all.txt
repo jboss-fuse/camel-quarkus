@@ -992,7 +992,6 @@ net.sf.j8583:j8583
 net.sf.jopt-simple:jopt-simple
 net.sf.jt400:jt400
 net.sf.saxon:Saxon-HE
-net.sourceforge.plantuml:plantuml-mit
 net.thauvin.erik.urlencoder:urlencoder-lib-jvm
 net.thisptr:jackson-jq
 net.thisptr:jackson-jq-extra

@@ -675,7 +675,6 @@ net.minidev:accessors-smart
 net.minidev:json-smart
 net.sf.jt400:jt400
 net.sf.saxon:Saxon-HE
-net.sourceforge.plantuml:plantuml-mit
 net.thauvin.erik.urlencoder:urlencoder-lib-jvm
 net.thisptr:jackson-jq
 net.thisptr:jackson-jq-extra
@@ -1358,7 +1357,6 @@ org.cometd.java:cometd-java-client-http-common
 org.cometd.java:cometd-java-client-http-jetty
 org.cometd.java:cometd-java-common
 org.commonmark:commonmark
-org.conscrypt:conscrypt-openjdk-uber
 org.crac:crac
 org.eclipse.angus:angus-activation
 org.eclipse.angus:angus-mail

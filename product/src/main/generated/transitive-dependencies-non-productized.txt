@@ -1079,6 +1079,7 @@ org.cometd.java:cometd-java-server-common
 org.cometd.java:cometd-java-server-http-jakarta
 org.cometd.java:cometd-java-server-websocket-common
 org.cometd.java:cometd-java-server-websocket-jetty
+org.conscrypt:conscrypt-openjdk-uber
 org.drools:drools-alphanetwork-compiler
 org.drools:drools-base
 org.drools:drools-canonical-model
